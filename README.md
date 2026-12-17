@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vedolol/vedolol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://vedo.lol">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:172554&height=140&section=header&text=vedo&fontSize=56&fontColor=ffffff&fontAlignY=52&animation=fadeIn" width="100%" alt="vedo" />
+</a>
 
-Here are some ideas to get you started:
+<br /><br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,nodejs,php,html,css&theme=dark" alt="stack" />
+</p>
+
+<br />
+
+<p align="center">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=vedolol&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=3b82f6&text_color=c9d1d9" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedolol&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9" />
+</p>
+
+</div>
